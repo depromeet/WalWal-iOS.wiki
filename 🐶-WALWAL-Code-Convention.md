@@ -537,7 +537,7 @@
 ### 3. Rx Extension
 ```swift
 // Case 1
-extension Reactive where Base: CMCButton {
+extension Reactive where Base: CustomButton {
   public var tap: ControlEvent<Void> {
     let source: Observable<Void> = self.base.rx.tapGesture()
       .when(.recognized)
