@@ -14,7 +14,8 @@
 
 
 ## 2️⃣ Commit
-ex) feat: 로그인 구현 
+> 타입: #이슈번호 메세지  
+ex) feat: #1 로그인 구현 
 - **infra**: tuist & fastlane & script기능
 - **feat**: 기능 개발
 - **asset**: 이미지, 컬러셋
